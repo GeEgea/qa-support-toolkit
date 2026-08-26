@@ -179,7 +179,7 @@ qa-toolkit-lite/
 >
 > A more complete version of this toolkit exists, with deeper coverage and skills not available here.
 >
-> 📩 **egea.ge@gmail.com**
+> 📩 **egea.ge@gmail.com**  **https://www.linkedin.com/in/geovana-egea/**
 
 ---
 
